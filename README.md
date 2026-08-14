@@ -1,4 +1,4 @@
-# CodeAlpha_Web_Scraper_Automation
+# Web_Scraper_Automation
 
 > A production-grade CLI tool that automates extracting headings and email addresses from any webpage, with colorized terminal feedback and automatic, timestamped CSV export.
 
@@ -75,8 +75,8 @@ WebScraper.save_to_csv()  ──► output/scraped_data_{timestamp}.csv
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Muhammad1656/CodeAlpha_Web_Scraper_Automation.git
-cd CodeAlpha_Web_Scraper_Automation
+git clone https://github.com/Muhammad1656/Web_Scraper_Automation.git
+cd Web_Scraper_Automation
 
 # 2. (Recommended) Create a virtual environment
 python3 -m venv venv
